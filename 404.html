@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <title>ئاڵای کوردستان</title>
+    <!-- GitHub Pages serves the site from /<repository>/: the publish workflow replaces "/" with that path. -->
+    <base href="/flag/" />
+
+    <!-- Home-screen app: Safari → Share → Add to Home Screen opens it full-screen, without the address bar. -->
+    <link rel="manifest" href="manifest.webmanifest" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="ئاڵای کوردستان" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1c1f1c" media="(prefers-color-scheme: dark)" />
+    <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png" />
+
+    <link href="_framework/dotnet.87x1s5ixv5.js" rel="preload" as="script" fetchpriority="high" crossorigin="anonymous" integrity="sha256-rHHDdISAPNfCp3TOm1t2HgjbRYkMsGgpVET2sSq7WX4=" />
+    <link rel="stylesheet" href="_content/KurdishFlag.Shared/app.css" />
+    <script type="importmap">{
+  "imports": {
+    "./_framework/blazor.webassembly.js": "./_framework/blazor.webassembly.sqtsbfbg9z.js",
+    "./_framework/dotnet.js": "./_framework/dotnet.87x1s5ixv5.js",
+    "./_framework/dotnet.native.js": "./_framework/dotnet.native.bbiwzaak48.js",
+    "./_framework/dotnet.runtime.js": "./_framework/dotnet.runtime.l54crp4aof.js"
+  },
+  "scopes": {},
+  "integrity": {
+    "./_framework/blazor.webassembly.js": "sha256-bENDTeVDygKcWY0OWLqeiW3G77gsr9+HwOycG+C0gYA=",
+    "./_framework/blazor.webassembly.sqtsbfbg9z.js": "sha256-bENDTeVDygKcWY0OWLqeiW3G77gsr9+HwOycG+C0gYA=",
+    "./_framework/dotnet.87x1s5ixv5.js": "sha256-rHHDdISAPNfCp3TOm1t2HgjbRYkMsGgpVET2sSq7WX4=",
+    "./_framework/dotnet.js": "sha256-rHHDdISAPNfCp3TOm1t2HgjbRYkMsGgpVET2sSq7WX4=",
+    "./_framework/dotnet.native.bbiwzaak48.js": "sha256-SdDlvEu8c0iHGxmLq87F729/b/ZV4MXsRiYPEBeHugI=",
+    "./_framework/dotnet.native.js": "sha256-SdDlvEu8c0iHGxmLq87F729/b/ZV4MXsRiYPEBeHugI=",
+    "./_framework/dotnet.runtime.js": "sha256-CV91s0qrgeRX6YQJtZMc3TAjlZUHYJFvXPEmv2nIgjE=",
+    "./_framework/dotnet.runtime.l54crp4aof.js": "sha256-CV91s0qrgeRX6YQJtZMc3TAjlZUHYJFvXPEmv2nIgjE="
+  }
+}</script>
+</head>
+
+<body>
+    <!-- Animated splash: shown as soon as the WebView paints, removed by kurdFlag.hideSplash() once the app is ready. -->
+    <div id="splash" class="splash" aria-hidden="true">
+        <div class="splash-emblem">
+            <span class="splash-ring"></span>
+            <span class="splash-ring splash-ring--late"></span>
+            <svg class="splash-disc" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <defs><clipPath id="splash-clip"><circle cx="100" cy="100" r="100" /></clipPath></defs>
+                <g clip-path="url(#splash-clip)">
+                    <rect width="200" height="66.67" fill="#ED2024" />
+                    <rect y="66.67" width="200" height="66.67" fill="#FFFFFF" />
+                    <rect y="133.33" width="200" height="66.67" fill="#278E43" />
+                </g>
+                <g class="splash-sun">
+                    <polygon fill="#FEBD11" points="100,50 103.73,75.28 114.74,52.22 110.85,77.48 128.17,58.69 117,81.67 139.09,68.83 121.65,87.5 146.54,81.73 124.37,94.44 149.86,96.26 124.93,101.87 148.75,111.13 123.27,109.13 143.3,125 119.55,115.59 134.01,136.65 114.08,120.66 121.69,145.05 107.37,123.89 107.45,149.44 100,125 92.55,149.44 92.63,123.89 78.31,145.05 85.92,120.66 65.99,136.65 80.45,115.59 56.7,125 76.73,109.13 51.25,111.13 75.07,101.87 50.14,96.26 75.63,94.44 53.46,81.73 78.35,87.5 60.91,68.83 83,81.67 71.83,58.69 89.15,77.48 85.26,52.22 96.27,75.28" />
+                    <circle cx="100" cy="100" r="25" fill="#FEBD11" />
+                </g>
+            </svg>
+        </div>
+        <div class="splash-bar"><span></span></div>
+    </div>
+
+    <div id="app"></div>
+
+    <div id="blazor-error-ui" data-nosnippet>
+        An unhandled error has occurred.
+        <a href="." class="reload">Reload</a>
+        <span class="dismiss">✕</span>
+    </div>
+
+    <script src="_content/KurdishFlag.Shared/js/app.js"></script>
+    <script src="_framework/blazor.webassembly.sqtsbfbg9z.js"></script>
+    <script>
+        if ("serviceWorker" in navigator) navigator.serviceWorker.register("service-worker.js", { updateViaCache: "none" });
+    </script>
+</body>
+</html>

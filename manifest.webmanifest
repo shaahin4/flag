@@ -1,0 +1,20 @@
+{
+  "name": "ئاڵای کوردستان",
+  "short_name": "ئاڵای کوردستان",
+  "description": "Kurdistan flag: history, versions, meaning and design",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "ckb",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "any" },
+    { "src": "icon-192.png", "type": "image/png", "sizes": "192x192", "purpose": "any" },
+    { "src": "icon-180.png", "type": "image/png", "sizes": "180x180", "purpose": "any" }
+  ]
+}
